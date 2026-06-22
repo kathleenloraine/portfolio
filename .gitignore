@@ -1,0 +1,28 @@
+# Ignore embedded subrepositories
+document-skill/
+
+# Ignore large binary model files
+*.bin
+*.zip
+model.json
+weights.bin
+
+# Ignore extracted Jumpy game files
+Jumpy/
+jumpy_extracted/
+
+# Ignore markdown poems not related to portfolio
+facepalm_poem.md
+forest_poem.md
+the_magical_forest.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Node modules (if any future packages are added)
+node_modules/

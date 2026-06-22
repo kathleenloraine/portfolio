@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kathleen Loraine Fabillo - BS ICT Student Portfolio | Iloilo State University of Fisheries Science and Technology">
+  <meta name="keywords" content="Kathleen Loraine Fabillo, ISUFST, BS ICT, student portfolio, Iloilo web developer, system administrator">
+  <meta property="og:title" content="Kathleen Loraine Fabillo | BS ICT Portfolio">
+  <meta property="og:description" content="Professional student portfolio showcasing web systems, databases, and network administration projects.">
+  <meta property="og:type" content="website">
+  <title>Kathleen Loraine Fabillo | BS ICT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" role="banner">
+    <nav class="nav container" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="logo" aria-label="Home" id="logo-brand">KF<span class="logo-dot">.</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-list" role="menubar">
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#contact" class="nav-link nav-cta" role="menuitem">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-bg"></div>
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-greeting" id="hero-hi">Hello, I'm</p>
+        <h1 class="hero-name" id="main-name">Kathleen Loraine Fabillo</h1>
+        <p class="hero-title">
+          <span class="hero-title-prefix" id="title-pref">I build</span>
+          <span class="hero-title-typed" id="typed-text"></span>
+          <span class="hero-cursor" id="cursor">|</span>
+        </p>
+        <p class="hero-desc" id="main-desc">Incoming 3rd year student under the program of Bachelor of Science in Information Communication and Technology at Iloilo State University of Fisheries Science and Technology.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" id="hero-cta-1">View My Work</a>
+          <a href="#contact" class="btn btn-outline" id="hero-cta-2">Get In Touch</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-text" id="scroll-lbl">Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title" id="about-title">About Me</h2>
+        <div class="section-divider"></div>
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-avatar" id="avatar-container" aria-label="Upload your profile photo">
+              <img id="about-avatar-img" class="about-avatar-img" alt="Kathleen Loraine Fabillo profile photo">
+              <span class="avatar-initials" id="avatar-initials-text">KL</span>
+              <span class="avatar-upload-text">Upload Photo</span>
+            </div>
+            <input type="file" id="avatar-upload" accept="image/*" hidden>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number" data-target="3" id="stat-num-1">0</span>
+                <span class="stat-label" id="stat-lbl-1">Year Level</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="15" id="stat-num-2">0</span>
+                <span class="stat-label" id="stat-lbl-2">IT Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="95" id="stat-num-3">0</span>
+                <span class="stat-label" id="stat-lbl-3">Grade Avg %</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="10" id="stat-num-4">0</span>
+                <span class="stat-label" id="stat-lbl-4">Tech Skills</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="about-text" id="about-p1">
+              I am an enthusiastic and dedicated Bachelor of Science in Information Communication and Technology (BS ICT) student, currently entering my 3rd year at the Iloilo State University of Fisheries Science and Technology (ISUFST). I possess a strong foundation in database design, systems administration, web programming, and information system management.
+            </p>
+            <p class="about-text" id="about-p2">
+              My academic journey focuses on creating practical solutions for community and campus operations. I combine software development skills with network administration fundamentals to design scalable IT infrastructures and intuitive user interfaces. I love learning new web and database frameworks to stay on the cutting edge of tech.
+            </p>
+            <p class="about-text" id="about-p3">
+              Through student organizations and collaborative projects, I've developed solid skills in IT project management, technical support, and user experience design. I'm always open to new learning opportunities, internships, and networking with technology professionals.
+            </p>
+            <div class="about-tech-badges" id="about-badges-wrapper">
+              <span class="tech-badge">HTML5 / CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">PHP &amp; MySQL</span>
+              <span class="tech-badge">SQL Server</span>
+              <span class="tech-badge">Cisco Networking</span>
+              <span class="tech-badge">Systems Analysis</span>
+              <span class="tech-badge">Figma Prototyping</span>
+              <span class="tech-badge">Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title" id="skills-title">Skills &amp; Expertise</h2>
+        <div class="section-divider"></div>
+        <div class="skills-grid">
+          <div class="skill-category" data-category="frontend">
+            <div class="skill-category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="skill-category-title" id="skill-cat-title-1">Frontend</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span id="s1-name">HTML5 &amp; CSS3</span><span class="skill-percent" id="s1-perc">95%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s2-name">JavaScript (ES6+)</span><span class="skill-percent" id="s2-perc">88%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s3-name">Responsive Design</span><span class="skill-percent" id="s3-perc">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s4-name">Bootstrap &amp; Tailwind</span><span class="skill-percent" id="s4-perc">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="backend">
+            <div class="skill-category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><path d="M6 6h.01M6 18h.01"/>
+              </svg>
+            </div>
+            <h3 class="skill-category-title" id="skill-cat-title-2">Backend &amp; DB</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span id="s5-name">PHP Programming</span><span class="skill-percent" id="s5-perc">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s6-name">MySQL / SQL Server</span><span class="skill-percent" id="s6-perc">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s7-name">Node.js Basics</span><span class="skill-percent" id="s7-perc">78%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s8-name">Relational Databases</span><span class="skill-percent" id="s8-perc">86%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="86"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="networking">
+            <div class="skill-category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/>
+              </svg>
+            </div>
+            <h3 class="skill-category-title" id="skill-cat-title-3">ICT &amp; Systems</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span id="s9-name">Network Administration</span><span class="skill-percent" id="s9-perc">82%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s10-name">Systems Analysis</span><span class="skill-percent" id="s10-perc">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s11-name">Cisco Packet Tracer</span><span class="skill-percent" id="s11-perc">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s12-name">IT Troubleshooting</span><span class="skill-percent" id="s12-perc">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="tools">
+            <div class="skill-category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="skill-category-title" id="skill-cat-title-4">Tools &amp; Methods</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span id="s13-name">Git &amp; GitHub</span><span class="skill-percent" id="s13-perc">88%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s14-name">Figma Prototyping</span><span class="skill-percent" id="s14-perc">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s15-name">Technical Writing</span><span class="skill-percent" id="s15-perc">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span id="s16-name">Office Productivity</span><span class="skill-percent" id="s16-perc">95%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title" id="projects-title">Featured Projects</h2>
+        <div class="section-divider"></div>
+        <div class="project-filters" role="tablist" aria-label="Filter projects by category" id="filters-container">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Systems</button>
+          <button class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database</button>
+          <button class="filter-btn" data-filter="networking" role="tab" aria-selected="false">Networking</button>
+        </div>
+        <div class="projects-grid" role="list" id="projects-list-grid">
+          <article class="project-card" data-category="database" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="0">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-0">Enrollment Portal</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-0">ISUFST Campus Enrollment System</h3>
+              <p class="project-desc" id="proj-desc-0">A mockup database-driven student enrollment system designed to handle subject encodings, sections scheduling, and course prerequisite evaluations.</p>
+              <div class="project-tags" id="proj-tags-0">
+                <span>PHP</span><span>MySQL</span><span>CSS Glassmorphism</span><span>SQL Server</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #b5179e 0%, #7209b7 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="1">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-1">Iloilo Eco-Tourism</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-1">Iloilo Eco-Tourism Guide</h3>
+              <p class="project-desc" id="proj-desc-1">An interactive web portal promoting local eco-tourism destinations, marine sanctuaries, and cultural guides across the province of Iloilo.</p>
+              <div class="project-tags" id="proj-tags-1">
+                <span>JavaScript</span><span>HTML5</span><span>CSS3 Grid</span><span>Maps API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="database" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #9b51e0 0%, #bd00ff 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="2">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-2">Lab Asset Tracker</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-2">ICT Lab Inventory Manager</h3>
+              <p class="project-desc" id="proj-desc-2">A centralized hardware and software inventory portal for campus laboratories. Tracks PC specs, software license allocations, and repair history.</p>
+              <div class="project-tags" id="proj-tags-2">
+                <span>Node.js</span><span>Express</span><span>MongoDB</span><span>Vanilla JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #ff007f 0%, #bd00ff 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="3">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-3">Fisheries Marketplace</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-3">FishHub Local Marketplace</h3>
+              <p class="project-desc" id="proj-desc-3">An e-commerce marketplace proposal linking municipal fishers directly with local retail markets, ensuring fair pricing and fresh inventory logs.</p>
+              <div class="project-tags" id="proj-tags-3">
+                <span>PHP</span><span>MySQL</span><span>CSS Flexbox</span><span>Secure Login</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #00f2fe 0%, #00e5ff 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="4">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-4">Feedback Analytics</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-4">Student Survey Analytics</h3>
+              <p class="project-desc" id="proj-desc-4">A student response visualization system rendering interactive charts for student-faculty feedback performance evaluations.</p>
+              <div class="project-tags" id="proj-tags-4">
+                <span>JavaScript ES6</span><span>Chart.js</span><span>JSON Files</span><span>LocalStorage</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="networking" role="listitem">
+            <div class="project-img" style="--gradient: linear-gradient(135deg, #f72585 0%, #7209b7 100%);">
+              <div class="project-img-overlay">
+                <button class="project-view-btn" data-project="5">View Details</button>
+              </div>
+              <div class="project-img-label" id="proj-img-lbl-5">IT Dept Resource Hub</div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title" id="proj-title-5">ISUFST IT Resource Portal</h3>
+              <p class="project-desc" id="proj-desc-5">A collaborative resource portal providing access to syllabus documentation, campus network announcements, and lecture manuals.</p>
+              <div class="project-tags" id="proj-tags-5">
+                <span>HTML5</span><span>CSS Variable Theme</span><span>JSON Database</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <h2 class="section-title" id="experience-title">Academic &amp; IT Journey</h2>
+        <div class="section-divider"></div>
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date" id="tdate-1">2024 - Present</div>
+              <h3 class="timeline-role" id="trole-1">Incoming 3rd Year BS ICT Student</h3>
+              <h4 class="timeline-company" id="tcompany-1">Iloilo State University of Fisheries Science and Technology (ISUFST)</h4>
+              <ul class="timeline-details" id="tdetails-1">
+                <li>Major coursework in database structures, systems design, object programming, and network administration.</li>
+                <li>Designed class system mockups including student databases, enrollment flows, and campus asset trackers.</li>
+                <li>Participated in inter-school IT seminars, technology discussions, and local system administration workshops.</li>
+                <li>Maintaining excellent academic records in BS ICT major courses.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date" id="tdate-2">2023 - 2024</div>
+              <h3 class="timeline-role" id="trole-2">Student Lab Assistant (Part-Time)</h3>
+              <h4 class="timeline-company" id="tcompany-2">ISUFST Computer Laboratory</h4>
+              <ul class="timeline-details" id="tdetails-2">
+                <li>Performed PC hardware setups, software updates, and network troubleshooting under instructor supervision.</li>
+                <li>Assisted first-year students with introductory web design, algorithm planning, and spreadsheet workflows.</li>
+                <li>Developed a responsive reservation system mockup for computer laboratory scheduling.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date" id="tdate-3">2022 - 2023</div>
+              <h3 class="timeline-role" id="trole-3">Junior IT Club Member</h3>
+              <h4 class="timeline-company" id="tcompany-3">Junior ICT Association (ISUFST Chapter)</h4>
+              <ul class="timeline-details" id="tdetails-3">
+                <li>Assisted with organizing departmental IT seminars, quiz bowls, and orientation projects.</li>
+                <li>Contributed layout designs and resources for the club's monthly tech newsletters and updates.</li>
+                <li>Coordinated study groups focusing on algorithm development, database queries, and graphic designs.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title" id="contact-title">Get In Touch</h2>
+        <div class="section-divider"></div>
+        <div class="contact-grid">
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" name="name" class="form-input" required placeholder="Your name" autocomplete="name">
+                <span class="form-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" required placeholder="your@email.com" autocomplete="email">
+                <span class="form-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-input" required placeholder="What's this about?">
+                <span class="form-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-input form-textarea" required placeholder="Tell me about your project..." rows="5"></textarea>
+                <span class="form-error" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit" id="submit-btn-element">
+                <span class="btn-text" id="submit-btn-txt">Send Message</span>
+                <span class="btn-loading" hidden id="submit-btn-loading">Sending...</span>
+              </button>
+              <div class="form-success" hidden role="status" id="form-success-alert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="success-icon"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span id="form-success-txt">Message sent successfully! I'll get back to you soon.</span>
+              </div>
+            </form>
+          </div>
+          <div class="contact-info">
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3 id="cinfo-title-1">Email</h3>
+                <a href="mailto:kathleen.fabillo@student.isufst.edu.ph" id="cinfo-val-1">kathleen.fabillo@student.isufst.edu.ph</a>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3 id="cinfo-title-2">Location</h3>
+                <p id="cinfo-val-2">Iloilo, Philippines</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3 id="cinfo-title-3">GitHub</h3>
+                <a href="https://github.com/kathleenfabillo" target="_blank" rel="noopener noreferrer" id="cinfo-val-3">github.com/kathleenfabillo</a>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3 id="cinfo-title-4">LinkedIn</h3>
+                <a href="https://linkedin.com/in/kathleenfabillo" target="_blank" rel="noopener noreferrer" id="cinfo-val-4">linkedin.com/in/kathleenfabillo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-content">
+      <div class="footer-social">
+        <a href="https://github.com/kathleenfabillo" target="_blank" rel="noopener noreferrer" aria-label="GitHub" id="foot-soc-github">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/kathleenfabillo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" id="foot-soc-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+      <p class="footer-text" id="footer-text-content">&copy; <span id="year"></span> Kathleen Loraine Fabillo. BS ICT Student, ISUFST.</p>
+      <button class="back-to-top" aria-label="Scroll to top" title="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Project details">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <div class="modal-img" style="--gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);">
+          <span class="modal-img-label" id="modal-img-tag">Project Showcase</span>
+        </div>
+        <div class="modal-details">
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+          <p class="modal-date" id="modal-date">Date</p>
+          <p class="modal-description" id="modal-description">Description</p>
+          <div class="modal-tech" id="modal-tech">
+            <span class="modal-tech-label">Technologies:</span>
+            <div class="modal-tech-list" id="modal-tech-list"></div>
+          </div>
+          <div class="modal-links">
+            <a href="#" class="btn btn-primary" id="modal-live-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="#" class="btn btn-outline" id="modal-github-link" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              View Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Edit Panel System UI -->
+  <button class="edit-btn-floating" id="edit-toggle" aria-label="Toggle Edit Mode" title="Toggle Edit Mode">✏️</button>
+  <div class="edit-control-panel" id="edit-panel">
+    <div class="edit-panel-title">
+      <span>⚙️ Edit Mode</span>
+    </div>
+    <div class="edit-panel-actions">
+      <button class="edit-panel-btn edit-btn-save" id="edit-save-btn">💾 Save Draft</button>
+      <button class="edit-panel-btn edit-btn-download" id="edit-download-btn">📥 Download HTML</button>
+      <button class="edit-panel-btn edit-btn-discard" id="edit-discard-btn">❌ Discard</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
